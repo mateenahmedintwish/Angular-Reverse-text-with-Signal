@@ -1,0 +1,35 @@
+<div class="container infobox text-center">
+    <div class="d-flex align-items-center justify-content-center my-1">
+        <img src="../../../assets/tools/reverse_text.svg" alt="Reverse Text Icon">
+        <h1 class="text-primary p-2">Reverse Your Text Instantly</h1>
+    </div>
+
+    <h2 class="text-secondary">Easily reverse any text for fun, coding, or puzzles</h2>
+    <h2 class="text-secondary">Why Use a Text Reverser?</h2>
+    <h2 class="text-secondary">How to Reverse Text?</h2>
+
+    <h3 class="text-black-50">Step 1: Enter your text below</h3>
+    <h3 class="text-black-50">Step 2: Click "Reverse Text"</h3>
+    <h3 class="text-black-50">Step 3: Copy your reversed text</h3>
+</div>
+
+<mat-card class="search-container">
+    <mat-form-field class="full-width">
+        <mat-label>Enter your text to reverse</mat-label>
+        <textarea matInput #textInput rows="4" [(ngModel)]="inputText"></textarea>
+    </mat-form-field>
+</mat-card>
+
+    
+
+<mat-card class="button-container text-center">
+    <div class="container text-center mt-3">
+        <h4 class="text-secondary">Reversed Text:</h4>
+        <div class="output-box">
+            {{ reversedText() || 'No text to reverse' }}
+        </div>
+    </div>
+    <button mat-button color="primary" (click)="copyText()">
+        <mat-icon>content_copy</mat-icon>
+        Copy Reversed Text</button>
+</mat-card>
